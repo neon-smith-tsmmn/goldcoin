@@ -1,4 +1,4 @@
-Goldcoin Core version 0.14.4 is now available from:
+Goldcoin Core version 0.14.5 is now available from:
 
   <https://www.goldcoin.org/downloads.html>
 
@@ -30,14 +30,12 @@ frequently tested on them.
 Notable changes
 ===============
 
-Fix crash bug with duplicate inputs within a transaction.  Original Bitcoin Fix:  bitcoin#14247
+On May 11, 2020 at 0:00 UTC (Medium Time Past): 32 MB blocks will be allowed.  If a block larger than 2 MB is mined, nodes that are running old versions of Goldcoin will be disconnected.
 
 Credits
 =======
 
 Thanks to everyone who directly contributed to this release:
 
-Stouse49 (2):
-    Fix crash bug with duplicate inputs within a transaction
-    Fix bitmap format of install wizard image
+Stouse49
 
